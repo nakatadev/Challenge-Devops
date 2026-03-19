@@ -17,7 +17,7 @@ jobs:
 
       - name: Verificação de dependências
         run: |
-          cd app
+          cd ./App
           npm install
           npm audit --audit-level=high
 
